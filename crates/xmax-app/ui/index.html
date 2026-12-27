@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>xmax</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header id="topbar" data-tauri-drag-region>
+      <div class="brand" data-tauri-drag-region>
+        <svg class="logo-gate" viewBox="384 261 256 320" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="384" y="261" width="256" height="320" fill="#EEEEEE"/>
+          <rect x="448" y="325" width="128" height="61" fill="#1F1F1F"/>
+          <rect x="448" y="386" width="128" height="131" fill="#4B4B4B"/>
+        </svg>
+        <svg class="logo-word" viewBox="270 655 484 104" shape-rendering="crispEdges" aria-hidden="true">
+          <g>
+            <rect x="270" y="655" width="104" height="41.6" fill="#1F1F1F"/>
+            <rect x="270" y="696.6" width="104" height="62.4" fill="#4B4B4B"/>
+            <polygon points="270,655 290.8,655 374,738.2 374,759 353.2,759 270,675.8" fill="#AEAEAE"/>
+            <polygon points="353.2,655 374,655 374,675.8 290.8,759 270,759 270,738.2" fill="#AEAEAE"/>
+            <rect x="270" y="655" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="353.2" y="655" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="290.8" y="675.8" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="332.4" y="675.8" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="311.6" y="696.6" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="290.8" y="717.4" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="332.4" y="717.4" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="270" y="738.2" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="353.2" y="738.2" width="20.8" height="20.8" fill="#EEEEEE"/>
+          </g>
+          <g>
+            <rect x="390" y="655" width="134" height="41.6" fill="#1F1F1F"/>
+            <rect x="390" y="696.6" width="134" height="62.4" fill="#4B4B4B"/>
+            <rect x="390" y="655" width="57" height="20.8" fill="#EEEEEE"/>
+            <rect x="468" y="655" width="35" height="20.8" fill="#EEEEEE"/>
+            <rect x="390" y="655" width="21" height="104" fill="#EEEEEE"/>
+            <rect x="447" y="655" width="21" height="104" fill="#EEEEEE"/>
+            <rect x="503" y="675.8" width="21" height="83.2" fill="#EEEEEE"/>
+          </g>
+          <g>
+            <rect x="560" y="717.4" width="53" height="20.8" fill="#4B4B4B"/>
+            <rect x="539" y="655" width="94" height="20.8" fill="#EEEEEE"/>
+            <rect x="613" y="655" width="20" height="104" fill="#EEEEEE"/>
+            <rect x="539" y="696.6" width="94" height="20.8" fill="#EEEEEE"/>
+            <rect x="539" y="696.6" width="21" height="62.4" fill="#EEEEEE"/>
+            <rect x="539" y="738.2" width="94" height="20.8" fill="#EEEEEE"/>
+          </g>
+          <g>
+            <rect x="650" y="655" width="104" height="41.6" fill="#1F1F1F"/>
+            <rect x="650" y="696.6" width="104" height="62.4" fill="#4B4B4B"/>
+            <polygon points="650,655 670.8,655 754,738.2 754,759 733.2,759 650,675.8" fill="#AEAEAE"/>
+            <polygon points="733.2,655 754,655 754,675.8 670.8,759 650,759 650,738.2" fill="#AEAEAE"/>
+            <rect x="650" y="655" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="733.2" y="655" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="670.8" y="675.8" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="712.4" y="675.8" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="691.6" y="696.6" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="670.8" y="717.4" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="712.4" y="717.4" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="650" y="738.2" width="20.8" height="20.8" fill="#EEEEEE"/>
+            <rect x="733.2" y="738.2" width="20.8" height="20.8" fill="#EEEEEE"/>
+          </g>
+        </svg>
+      </div>
+      <span class="topbar-sep" aria-hidden="true"></span>
+      <nav class="tabs" aria-label="Views">
+        <button id="tab-agents" class="tab active" type="button" data-view="harness">Agents</button>
+        <button id="tab-settings" class="tab" type="button" data-view="settings">Settings</button>
+      </nav>
+      <div class="topbar-right">
+        <span id="version" class="version">v0.1.0</span>
+        <div class="window-controls">
+          <button id="win-min" class="win-btn" type="button" aria-label="Minimize">&#x2014;</button>
+          <button id="win-max" class="win-btn" type="button" aria-label="Maximize">&#x25A1;</button>
+          <button id="win-close" class="win-btn" type="button" aria-label="Close">&#x2715;</button>
+        </div>
+      </div>
+    </header>
+
+    <div id="workspace">
+      <aside id="sidebar">
+        <button id="new-session" class="new-session" type="button"><span class="plus">+</span><span>New session</span></button>
+        <div class="sidebar-scroll">
+          <section class="sidebar-section">
+            <h2 class="section-label">Sessions</h2>
+            <div id="session-list" class="nav-list"></div>
+          </section>
+          <section class="sidebar-section">
+            <h2 class="section-label">Projects</h2>
+            <div id="project-list" class="nav-list"></div>
+            <button id="open-folder" class="project-row open-folder" type="button">
+              <svg class="icon" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+                <path d="M1.5 4.5h4.2l1.5 1.5h7.3v6.5h-13z"/>
+                <path d="M8 7.2v3.4M6.3 8.9h3.4"/>
+              </svg>
+              <span class="project-name">Open folder</span>
+            </button>
+          </section>
+          <section id="git-section" class="sidebar-section git-section hidden">
+            <div class="section-head">
+              <h2 class="section-label">Git</h2>
+              <button id="git-refresh" class="icon-btn" type="button" aria-label="Refresh git status" title="Refresh git status">&#x21BB;</button>
+            </div>
+            <div id="git-branch" class="git-branch"></div>
+            <div id="git-files" class="git-files"></div>
+          </section>
+        </div>
+        <button id="sidebar-settings" class="sidebar-settings" type="button">
+          <svg class="icon" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <circle cx="8" cy="8" r="2.2"/>
+            <path d="M8 1.5v1.6M8 12.9v1.6M1.5 8h1.6M12.9 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M12.6 3.4l-1.1 1.1M4.5 11.5l-1.1 1.1"/>
+          </svg>
+          <span>Settings</span>
+        </button>
+      </aside>
+
+      <main id="main">
+        <section id="view-agents" class="view active">
+          <div class="chat-wrap">
+            <div id="chat" class="chat">
+              <div id="empty-state" class="empty-state">
+                <svg class="empty-gate" viewBox="384 261 256 320" shape-rendering="crispEdges" aria-hidden="true">
+                  <rect x="384" y="261" width="256" height="320" fill="#EEEEEE"/>
+                  <rect x="448" y="325" width="128" height="61" fill="#1F1F1F"/>
+                  <rect x="448" y="386" width="128" height="131" fill="#4B4B4B"/>
+                </svg>
+                <p class="empty-hint">Ask xmax anything</p>
+                <p id="empty-folder" class="empty-folder hidden"></p>
+                <div id="key-state" class="key-state hidden">
+                  <p id="key-state-text" class="key-state-text"></p>
+                  <button id="open-settings" class="btn-secondary" type="button">Open Settings</button>
+                </div>
+              </div>
+              <div id="messages" class="messages"></div>
+            </div>
+            <button id="jump-latest" class="jump-latest hidden" type="button">&#x2193; latest</button>
+          </div>
+
+          <div class="prompt-wrap">
+            <div id="prompt-box" class="prompt-box">
+              <div id="model-menu" class="menu hidden" role="listbox" aria-label="Model"></div>
+              <div id="harness-menu" class="menu hidden" role="listbox" aria-label="Harness"></div>
+              <div id="file-menu" class="menu file-menu hidden" role="listbox" aria-label="Files"></div>
+              <div id="attachments" class="attachments hidden"></div>
+              <div class="prompt-line">
+                <span class="prompt-chevron" aria-hidden="true">&#x203A;</span>
+                <textarea id="prompt-input" rows="1" placeholder="Ask xmax anything..." spellcheck="false" autocomplete="off"></textarea>
+              </div>
+              <div class="prompt-controls">
+                <div class="chips">
+                  <button id="model-chip" class="chip" type="button" aria-haspopup="listbox" aria-expanded="false">
+                    <span id="model-chip-label">claude-sonnet-4.5</span>
+                    <span class="chevron" aria-hidden="true">&#x2304;</span>
+                  </button>
+                  <button id="harness-chip" class="chip" type="button" aria-haspopup="listbox" aria-expanded="false">
+                    <span id="harness-chip-label">Claude Code harness</span>
+                    <span class="chevron" aria-hidden="true">&#x2304;</span>
+                  </button>
+                  <button id="plan-chip" class="chip plan-chip" type="button" aria-pressed="false" title="Plan mode: read-only planning">
+                    <span class="plan-dot" aria-hidden="true"></span>
+                    <span id="plan-chip-label">plan</span>
+                  </button>
+                </div>
+                <button id="send-btn" class="send-btn" type="button" aria-label="Send">&#x2191;</button>
+              </div>
+            </div>
+          </div>
+
+          <footer id="statusbar" class="statusbar">
+            <div class="status-left">
+              <span id="status-dot" class="status-dot ready"></span>
+              <span id="status-text">ready</span>
+            </div>
+            <div class="status-right">
+              <span id="status-usage" class="status-usage hidden"></span>
+              <span id="status-model">model: claude-sonnet-4.5</span>
+              <span class="status-sep" aria-hidden="true">&#x00B7;</span>
+              <span id="status-harness">Claude Code harness</span>
+            </div>
+          </footer>
+        </section>
+
+        <section id="view-harness" class="view">
+          <div class="panel-page">
+            <div class="panel">
+              <div class="panel-head">
+                <div>
+                  <h1 class="page-title">Harness</h1>
+                  <p class="page-subtitle">Choose the active harness for new sessions.</p>
+                </div>
+                <button id="open-models" class="btn-secondary" type="button">Models &#x2192;</button>
+              </div>
+              <div id="harness-options" class="harness-options"></div>
+              <div class="panel-section-title">Model source</div>
+              <div id="source-rows" class="source-rows"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="view-models" class="view">
+          <div class="panel-page">
+            <div class="panel panel-plain">
+              <div class="panel-head">
+                <div>
+                  <h1 class="page-title">Models</h1>
+                  <p class="page-subtitle">Choose a model for the selected agent.</p>
+                </div>
+                <div class="panel-actions">
+                  <button id="refresh-models" class="btn-secondary" type="button">Refresh</button>
+                  <button id="back-to-harness" class="btn-secondary" type="button">&#x2190; Harness</button>
+                </div>
+              </div>
+              <div id="models-groups" class="models-groups"></div>
+              <p class="models-note">Models run inside the selected harness.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="view-settings" class="view">
+          <div class="settings-panel">
+            <div class="settings-section-label">Settings</div>
+            <div id="settings-rows" class="settings-rows"></div>
+            <div class="settings-section-label settings-setup-label">Setup</div>
+            <div id="setup-rows" class="setup-rows"></div>
+            <p id="settings-config-error" class="settings-error hidden"></p>
+            <p class="settings-note">Keys are stored locally on this machine and never logged.</p>
+          </div>
+        </section>
+      </main>
+    </div>
+    <div id="diff-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Diff">
+      <div class="modal-panel">
+        <div class="modal-head">
+          <span id="diff-title" class="modal-title"></span>
+          <span id="diff-stats" class="diff-stats"></span>
+          <button id="diff-close" class="icon-btn" type="button" aria-label="Close diff">&#x2715;</button>
+        </div>
+        <pre id="diff-body" class="diff-body"></pre>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+[package]
+name = "xmax-providers"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+async-trait.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+xmax-core = { path = "../xmax-core" }
+
+[dev-dependencies]
+tokio.workspace = true

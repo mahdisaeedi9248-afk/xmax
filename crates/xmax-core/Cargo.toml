@@ -1,0 +1,12 @@
+[package]
+name = "xmax-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+ignore = "0.4"
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+uuid.workspace = true
