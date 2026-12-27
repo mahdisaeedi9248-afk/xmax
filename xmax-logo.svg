@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" shape-rendering="crispEdges">
+  <g id="gate-icon">
+    <rect x="384" y="261" width="256" height="320" fill="#EEEEEE"/>
+    <rect x="448" y="325" width="128" height="61" fill="#1F1F1F"/>
+    <rect x="448" y="386" width="128" height="131" fill="#4B4B4B"/>
+  </g>
+  <g id="letter-x1">
+    <rect x="270.00" y="655.00" width="104.00" height="41.60" fill="#1F1F1F"/>
+    <rect x="270.00" y="696.60" width="104.00" height="62.40" fill="#4B4B4B"/>
+    <polygon points="270.00,655.00 290.80,655.00 374.00,738.20 374.00,759.00 353.20,759.00 270.00,675.80" fill="#AEAEAE"/>
+    <polygon points="353.20,655.00 374.00,655.00 374.00,675.80 290.80,759.00 270.00,759.00 270.00,738.20" fill="#AEAEAE"/>
+    <rect x="270.00" y="655.00" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="353.20" y="655.00" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="290.80" y="675.80" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="332.40" y="675.80" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="311.60" y="696.60" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="290.80" y="717.40" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="332.40" y="717.40" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="270.00" y="738.20" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="353.20" y="738.20" width="20.80" height="20.80" fill="#EEEEEE"/>
+  </g>
+  <g id="letter-m">
+    <rect x="390" y="655.00" width="134" height="41.60" fill="#1F1F1F"/>
+    <rect x="390" y="696.60" width="134" height="62.40" fill="#4B4B4B"/>
+    <rect x="390" y="655.00" width="57" height="20.80" fill="#EEEEEE"/>
+    <rect x="468" y="655.00" width="35" height="20.80" fill="#EEEEEE"/>
+    <rect x="390" y="655.00" width="21" height="104.00" fill="#EEEEEE"/>
+    <rect x="447" y="655.00" width="21" height="104.00" fill="#EEEEEE"/>
+    <rect x="503" y="675.80" width="21" height="83.20" fill="#EEEEEE"/>
+  </g>
+  <g id="letter-a">
+    <rect x="560" y="717.40" width="53" height="20.80" fill="#4B4B4B"/>
+    <rect x="539" y="655.00" width="94" height="20.80" fill="#EEEEEE"/>
+    <rect x="613" y="655.00" width="20" height="104.00" fill="#EEEEEE"/>
+    <rect x="539" y="696.60" width="94" height="20.80" fill="#EEEEEE"/>
+    <rect x="539" y="696.60" width="21" height="62.40" fill="#EEEEEE"/>
+    <rect x="539" y="738.20" width="94" height="20.80" fill="#EEEEEE"/>
+  </g>
+  <g id="letter-x2">
+    <rect x="650.00" y="655.00" width="104.00" height="41.60" fill="#1F1F1F"/>
+    <rect x="650.00" y="696.60" width="104.00" height="62.40" fill="#4B4B4B"/>
+    <polygon points="650.00,655.00 670.80,655.00 754.00,738.20 754.00,759.00 733.20,759.00 650.00,675.80" fill="#AEAEAE"/>
+    <polygon points="733.20,655.00 754.00,655.00 754.00,675.80 670.80,759.00 650.00,759.00 650.00,738.20" fill="#AEAEAE"/>
+    <rect x="650.00" y="655.00" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="733.20" y="655.00" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="670.80" y="675.80" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="712.40" y="675.80" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="691.60" y="696.60" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="670.80" y="717.40" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="712.40" y="717.40" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="650.00" y="738.20" width="20.80" height="20.80" fill="#EEEEEE"/>
+    <rect x="733.20" y="738.20" width="20.80" height="20.80" fill="#EEEEEE"/>
+  </g>
+</svg>
